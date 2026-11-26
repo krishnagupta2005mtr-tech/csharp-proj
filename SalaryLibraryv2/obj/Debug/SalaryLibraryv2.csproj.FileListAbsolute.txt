@@ -1,0 +1,6 @@
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\SalaryLibraryv2\bin\Debug\SalaryLibraryv2.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\SalaryLibraryv2\bin\Debug\SalaryLibraryv2.pdb
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\SalaryLibraryv2\obj\Debug\SalaryLibraryv2.csproj.AssemblyReference.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\SalaryLibraryv2\obj\Debug\SalaryLibraryv2.csproj.CoreCompileInputs.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\SalaryLibraryv2\obj\Debug\SalaryLibraryv2.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\SalaryLibraryv2\obj\Debug\SalaryLibraryv2.pdb

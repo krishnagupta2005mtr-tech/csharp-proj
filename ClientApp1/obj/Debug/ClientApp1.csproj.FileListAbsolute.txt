@@ -1,0 +1,11 @@
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\bin\Debug\ClientApp1.exe.config
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\bin\Debug\ClientApp1.exe
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\bin\Debug\ClientApp1.pdb
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\bin\Debug\SalaryLibraryV1.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\bin\Debug\SalaryLibraryV1.pdb
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\bin\Debug\SalaryLibraryV1.dll.config
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\obj\Debug\ClientApp1.csproj.AssemblyReference.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\obj\Debug\ClientApp1.csproj.CoreCompileInputs.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\obj\Debug\ClientApp1.csproj.Up2Date
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\obj\Debug\ClientApp1.exe
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\ClientApp1\obj\Debug\ClientApp1.pdb

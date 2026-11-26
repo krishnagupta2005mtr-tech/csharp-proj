@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="AttendanceApp/AttendanceApp.csproj" Id="dd07c4e8-4895-4889-9bab-c3e9039ba9eb" />
+  <Project Path="ClientApp1/ClientApp1.csproj" Id="f68465d8-49c9-4568-b600-1399606a30c4" />
+  <Project Path="ClientApp2/ClientApp2.csproj" Id="14a59185-8f77-4857-8119-b9f1939ed2fd" />
+  <Project Path="ExamApp/ExamApp.csproj" Id="fa124183-3898-49be-8cb8-0f59921e8bd9" />
+  <Project Path="SalaryLibraryV1/SalaryLibraryV1.csproj" Id="6156c53a-d39f-4642-b9c7-0e56aaf976ee" />
+  <Project Path="SalaryLibraryv2/SalaryLibraryv2.csproj" Id="c19f5fff-926c-4f66-8ebe-b337910d6e20" />
+  <Project Path="TaxConsoleApp/TaxConsoleApp.csproj" />
+  <Project Path="TaxLibrary/TaxLibrary.csproj" />
+  <Project Path="UniversityLibrary/UniversityLibrary.csproj" Id="f2ec076d-e6b4-4272-9151-76d502f144d8" />
+</Solution>

@@ -1,0 +1,6 @@
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\UniversityLibrary\bin\Debug\UniversityLibrary.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\UniversityLibrary\bin\Debug\UniversityLibrary.pdb
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\UniversityLibrary\obj\Debug\UniversityLibrary.csproj.AssemblyReference.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\UniversityLibrary\obj\Debug\UniversityLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\UniversityLibrary\obj\Debug\UniversityLibrary.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\UniversityLibrary\obj\Debug\UniversityLibrary.pdb

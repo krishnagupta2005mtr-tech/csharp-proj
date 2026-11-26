@@ -1,0 +1,9 @@
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\AttendanceApp\obj\Debug\AttendanceApp.csproj.AssemblyReference.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\AttendanceApp\obj\Debug\AttendanceApp.csproj.CoreCompileInputs.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\AttendanceApp\bin\Debug\AttendanceApp.exe.config
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\AttendanceApp\bin\Debug\AttendanceApp.exe
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\AttendanceApp\bin\Debug\AttendanceApp.pdb
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\AttendanceApp\bin\Debug\UniversityLibrary.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\AttendanceApp\obj\Debug\Attendan.AE10E602.Up2Date
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\AttendanceApp\obj\Debug\AttendanceApp.exe
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\AttendanceApp\obj\Debug\AttendanceApp.pdb

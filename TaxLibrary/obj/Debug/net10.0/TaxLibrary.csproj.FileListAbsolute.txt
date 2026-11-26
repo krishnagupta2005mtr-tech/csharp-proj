@@ -1,0 +1,13 @@
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\bin\Debug\net10.0\TaxLibrary.deps.json
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\bin\Debug\net10.0\TaxLibrary.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\bin\Debug\net10.0\TaxLibrary.pdb
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\TaxLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\TaxLibrary.AssemblyInfoInputs.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\TaxLibrary.AssemblyInfo.cs
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\TaxLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\TaxLibrary.sourcelink.json
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\TaxLibrary.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\refint\TaxLibrary.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\TaxLibrary.pdb
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\ref\TaxLibrary.dll
+C:\Users\Krishna\OneDrive\Desktop\csharp\TaxLibrary\TaxLibrary\obj\Debug\net10.0\TaxLibrary.csproj.Up2Date

@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA124183-3898-49BE-8CB8-0F59921E8BD9}|ExamApp\\ExamApp.csproj|c:\\users\\krishna\\onedrive\\desktop\\csharp\\taxlibrary\\examapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA124183-3898-49BE-8CB8-0F59921E8BD9}|ExamApp\\ExamApp.csproj|solutionrelative:examapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2EC076D-E6B4-4272-9151-76D502F144D8}|UniversityLibrary\\UniversityLibrary.csproj|C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\universitylibrary\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2EC076D-E6B4-4272-9151-76D502F144D8}|UniversityLibrary\\UniversityLibrary.csproj|solutionrelative:universitylibrary\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14A59185-8F77-4857-8119-B9F1939ED2FD}|ClientApp2\\ClientApp2.csproj|C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\clientapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14A59185-8F77-4857-8119-B9F1939ED2FD}|ClientApp2\\ClientApp2.csproj|solutionrelative:clientapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68465D8-49C9-4568-B600-1399606A30C4}|ClientApp1\\ClientApp1.csproj|C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\clientapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F68465D8-49C9-4568-B600-1399606A30C4}|ClientApp1\\ClientApp1.csproj|solutionrelative:clientapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C19F5FFF-926C-4F66-8EBE-B337910D6E20}|SalaryLibraryv2\\SalaryLibraryv2.csproj|C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\salarylibraryv2\\salarycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C19F5FFF-926C-4F66-8EBE-B337910D6E20}|SalaryLibraryv2\\SalaryLibraryv2.csproj|solutionrelative:salarylibraryv2\\salarycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD07C4E8-4895-4889-9BAB-C3E9039BA9EB}|AttendanceApp\\AttendanceApp.csproj|C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\attendanceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD07C4E8-4895-4889-9BAB-C3E9039BA9EB}|AttendanceApp\\AttendanceApp.csproj|solutionrelative:attendanceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SalaryLibraryv2||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SalaryLibraryV1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6156C53A-D39F-4642-B9C7-0E56AAF976EE}|SalaryLibraryV1\\SalaryLibraryV1.csproj|C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\salarylibraryv1\\salarycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6156C53A-D39F-4642-B9C7-0E56AAF976EE}|SalaryLibraryV1\\SalaryLibraryV1.csproj|solutionrelative:salarylibraryv1\\salarycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4229A86-9915-8223-22CD-205918D5996F}|TaxConsoleApp\\TaxConsoleApp.csproj|c:\\users\\krishna\\onedrive\\desktop\\csharp\\taxlibrary\\taxconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4229A86-9915-8223-22CD-205918D5996F}|TaxConsoleApp\\TaxConsoleApp.csproj|solutionrelative:taxconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F38A63-523B-D145-DC44-86C12686733C}|TaxLibrary\\TaxLibrary.csproj|c:\\users\\krishna\\onedrive\\desktop\\csharp\\taxlibrary\\taxlibrary\\taxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F38A63-523B-D145-DC44-86C12686733C}|TaxLibrary\\TaxLibrary.csproj|solutionrelative:taxlibrary\\taxcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\ClientApp2\\Program.cs",
+              "RelativeDocumentMoniker": "ClientApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\ClientApp2\\Program.cs",
+              "RelativeToolTip": "ClientApp2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAMzMzMzMLwAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T12:30:27.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\ClientApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ClientApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\ClientApp1\\Program.cs",
+              "RelativeToolTip": "ClientApp1\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T12:30:27.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalaryLibraryv2",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\SalaryLibraryv2\\SalaryLibraryv2.csproj",
+              "RelativeDocumentMoniker": "SalaryLibraryv2\\SalaryLibraryv2.csproj",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\SalaryLibraryv2\\SalaryLibraryv2.csproj",
+              "RelativeToolTip": "SalaryLibraryv2\\SalaryLibraryv2.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-03T08:42:06.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\TaxConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "TaxConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\TaxConsoleApp\\Program.cs",
+              "RelativeToolTip": "TaxConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T13:03:38.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaxCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\TaxLibrary\\TaxCalculator.cs",
+              "RelativeDocumentMoniker": "TaxLibrary\\TaxCalculator.cs",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\TaxLibrary\\TaxCalculator.cs",
+              "RelativeToolTip": "TaxLibrary\\TaxCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T12:45:14.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalaryCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\SalaryLibraryv2\\SalaryCalculator.cs",
+              "RelativeDocumentMoniker": "SalaryLibraryv2\\SalaryCalculator.cs",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\SalaryLibraryv2\\SalaryCalculator.cs",
+              "RelativeToolTip": "SalaryLibraryv2\\SalaryCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T08:42:06.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SalaryLibraryV1",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\SalaryLibraryV1\\SalaryLibraryV1.csproj",
+              "RelativeDocumentMoniker": "SalaryLibraryV1\\SalaryLibraryV1.csproj",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\SalaryLibraryV1\\SalaryLibraryV1.csproj",
+              "RelativeToolTip": "SalaryLibraryV1\\SalaryLibraryV1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-03T08:35:38.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SalaryCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\SalaryLibraryV1\\SalaryCalculator.cs",
+              "RelativeDocumentMoniker": "SalaryLibraryV1\\SalaryCalculator.cs",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\SalaryLibraryV1\\SalaryCalculator.cs",
+              "RelativeToolTip": "SalaryLibraryV1\\SalaryCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T08:13:22.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\AttendanceApp\\Program.cs",
+              "RelativeDocumentMoniker": "AttendanceApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\AttendanceApp\\Program.cs",
+              "RelativeToolTip": "AttendanceApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T16:31:03.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\ExamApp\\Program.cs",
+              "RelativeDocumentMoniker": "ExamApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\ExamApp\\Program.cs",
+              "RelativeToolTip": "ExamApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T15:49:19.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\UniversityLibrary\\Student.cs",
+              "RelativeDocumentMoniker": "UniversityLibrary\\Student.cs",
+              "ToolTip": "C:\\Users\\Krishna\\OneDrive\\Desktop\\csharp\\TaxLibrary\\UniversityLibrary\\Student.cs",
+              "RelativeToolTip": "UniversityLibrary\\Student.cs",
+              "ViewState": "AgIAAAkAAABgMzMzMzMXwA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T13:55:23.013Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
